@@ -1,0 +1,95 @@
+/* Tailwind CSS Config */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css');
+
+/* Custom CSS */
+:where([class^="ri-"])::before {
+    content: "\f3c2";
+}
+
+.hero-bg {
+    background-color: #16a34a;
+    background-image: url('assets/first-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    will-change: auto;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+}
+
+.animate-fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.animate-fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gradient-overlay {
+    background: linear-gradient(135deg, rgba(22, 163, 74, 0.9) 0%, rgba(249, 115, 22, 0.8) 100%);
+}
+
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.tab-active {
+    background-color: #16a34a;
+    color: white;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.testimonial-card {
+    min-height: 200px;
+}
+
+.mobile-menu {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.mobile-menu.open {
+    transform: translateX(0);
+}
+
+/* Custom Colors */
+:root {
+    --primary: #16a34a;
+    --secondary: #f97316;
+}
+
+/* Custom Border Radius */
+.rounded-button {
+    border-radius: 8px;
+}
+
+/* Custom Fonts */
+.font-pacifico {
+    font-family: 'Pacifico', serif;
+}
+
+.font-sans {
+    font-family: 'Inter', sans-serif;
+}

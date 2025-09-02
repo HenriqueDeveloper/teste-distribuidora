@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Connecta Distribuidora de Alimentos - Conectando você à melhor qualidade
+    </title>
+    <meta
+      name="description"
+      content="Distribuidora de alimentos frescos e de qualidade. Fornecimento para restaurantes, supermercados e cozinhas industriais com entrega rápida e preços competitivos."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="assets/first-background.jpg">
+
+    <!-- External CSS and JS -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
+    <script src="script.js"></script>
+  </head>
+  <body class="font-sans">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white shadow-lg z-50">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex items-center justify-between h-24">
+          <div class="flex items-center">
+            <img src="assets/Logo Connecta Distribuidora.png" alt="Connecta Distribuidora" class="h-20 w-auto">
+          </div>
+
+          <nav class="hidden lg:flex items-center space-x-8">
+            <a
+              href="#inicio"
+              class="text-gray-700 hover:text-primary transition-colors font-medium"
+              >Início</a
+            >
+            <a
+              href="#sobre"
+              class="text-gray-700 hover:text-primary transition-colors font-medium"
+              >Sobre Nós</a
+            >
+            <a
+              href="#produtos"
+              class="text-gray-700 hover:text-primary transition-colors font-medium"
+              >Produtos</a
+            >
+            <a
+              href="#servicos"
+              class="text-gray-700 hover:text-primary transition-colors font-medium"
+              >Serviços</a
+            >
+            <a
+              href="#depoimentos"
+              class="text-gray-700 hover:text-primary transition-colors font-medium"
+              >Depoimentos</a
+            >
+            <a
+              href="#blog"
+              class="text-gray-700 hover:text-primary transition-colors font-medium"
+              >Blog</a
+            >
+            <a
+              href="#contato"
+              class="text-gray-700 hover:text-primary transition-colors font-medium"
+              >Contato</a
+            >
+          </nav>
+
+          <div class="flex items-center space-x-4">
+            <button
+              class="hidden lg:block bg-secondary text-white px-6 py-2 !rounded-button font-semibold hover:bg-orange-600 transition-colors whitespace-nowrap"
+            >
+              Solicitar Orçamento
+            </button>
+
+            <button
+              class="lg:hidden w-8 h-8 flex items-center justify-center"
+              id="mobile-menu-btn"
+            >
+              <i class="ri-menu-line text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        class="mobile-menu lg:hidden fixed top-24 left-0 w-full h-screen bg-white z-40"
+        id="mobile-menu"
+      >
+        <nav class="px-4 py-8 space-y-4">
+          <a
+            href="#inicio"
+            class="block text-gray-700 hover:text-primary transition-colors font-medium py-2"
+            >Início</a
+          >
+          <a
+            href="#sobre"
+            class="block text-gray-700 hover:text-primary transition-colors font-medium py-2"
+            >Sobre Nós</a
+          >
+          <a
+            href="#produtos"
+            class="block text-gray-700 hover:text-primary transition-colors font-medium py-2"
+            >Produtos</a
+          >
+          <a
+            href="#servicos"
+            class="block text-gray-700 hover:text-primary transition-colors font-medium py-2"
+            >Serviços</a
+          >
+          <a
+            href="#depoimentos"
+            class="block text-gray-700 hover:text-primary transition-colors font-medium py-2"
+            >Depoimentos</a
+          >
+          <a
+            href="#blog"
+            class="block text-gray-700 hover:text-primary transition-colors font-medium py-2"
+            >Blog</a
+          >
+          <a
+            href="#contato"
+            class="block text-gray-700 hover:text-primary transition-colors font-medium py-2"
+            >Contato</a
+          >
+          <button
+            class="w-full bg-secondary text-white px-6 py-3 !rounded-button font-semibold hover:bg-orange-600 transition-colors whitespace-nowrap mt-4"
+          >
+            Solicitar Orçamento
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="inicio"
+      class="hero-bg min-h-screen flex items-center relative"
+    >
+      <div class="gradient-overlay absolute inset-0"></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 w-full">
+        <div class="text-center text-white">
+          <h1 class="text-5xl lg:text-7xl font-bold mb-6 animate-fade-in">
+            Conectando você à<br />
+            <span class="text-yellow-300">melhor qualidade</span><br />
+            em alimentos
+          </h1>
+          <p
+            class="text-xl lg:text-2xl mb-8 max-w-3xl mx-auto font-light animate-fade-in"
+          >
+            Distribuidora especializada em alimentos frescos e de qualidade
+            premium para restaurantes, supermercados e cozinhas industriais
+          </p>
+          <div
+            class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in"
+          >
+            <button
+              class="bg-secondary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-orange-600 transition-colors whitespace-nowrap"
+            >
+              Conhecer Produtos
+            </button>
+            <button
+              class="border-2 border-white text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-white hover:text-primary transition-colors whitespace-nowrap"
+            >
+              Solicitar Orçamento
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-fade-in">
+            <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+              Sobre a <span class="text-primary">Connecta</span>
+            </h2>
+            <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+              Há mais de 15 anos no mercado, a Connecta Distribuidora de
+              Alimentos é referência em qualidade e confiabilidade no
+              fornecimento de produtos alimentícios frescos e premium.
+            </p>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+              Nossa missão é conectar produtores e consumidores através de uma
+              cadeia de distribuição eficiente, garantindo que alimentos de alta
+              qualidade cheguem à mesa dos brasileiros com frescor e segurança
+              alimentar.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-6">
+              <div class="text-center">
+                <div
+                  class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full mx-auto mb-3"
+                >
+                  <i class="ri-award-line text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-gray-800 mb-2">Missão</h3>
+                <p class="text-sm text-gray-600">
+                  Conectar qualidade e frescor
+                </p>
+              </div>
+              <div class="text-center">
+                <div
+                  class="w-16 h-16 flex items-center justify-center bg-secondary text-white rounded-full mx-auto mb-3"
+                >
+                  <i class="ri-eye-line text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-gray-800 mb-2">Visão</h3>
+                <p class="text-sm text-gray-600">Ser líder em distribuição</p>
+              </div>
+              <div class="text-center">
+                <div
+                  class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full mx-auto mb-3"
+                >
+                  <i class="ri-heart-line text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-gray-800 mb-2">Valores</h3>
+                <p class="text-sm text-gray-600">Qualidade e confiança</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="animate-fade-in">
+            <div class="grid grid-cols-2 gap-4">
+              <img
+                src="https://readdy.ai/api/search-image?query=Snacks%20and%20packaged%20foods%20distribution%20center%20with%20chips%20nuts%20and%20dried%20fruits%20professional%20storage%20modern%20facility%20premium%20quality&width=400&height=300&seq=about3&orientation=landscape"
+
+                alt="Armazém da Connecta"
+                class="rounded-lg object-cover h-48 w-full"
+              />
+              <img
+                src="https://readdy.ai/api/search-image?query=Professional%20team%20of%20food%20distribution%20specialists%20in%20modern%20facility%20wearing%20uniforms%20quality%20inspection%20fresh%20produce%20teamwork%20collaboration&width=400&height=300&seq=about2&orientation=landscape"
+                alt="Equipe Connecta"
+                class="rounded-lg object-cover h-48 w-full"
+              />
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20organic%20vegetables%20and%20fruits%20delivery%20truck%20loading%20premium%20quality%20produce%20professional%20food%20distribution%20logistics&width=400&height=300&seq=about3&orientation=landscape"
+                alt="Entrega Connecta"
+                class="rounded-lg object-cover h-48 w-full"
+              />
+              <img
+                src="https://readdy.ai/api/search-image?query=Professional%20dairy%20products%20cold%20storage%20facility%20with%20cheese%20milk%20and%20yogurt%20modern%20refrigeration%20system%20clean%20organized%20environment&width=400&height=300&seq=about2&orientation=landscape"
+
+                alt="Qualidade Connecta"
+                class="rounded-lg object-cover h-48 w-full"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16 animate-fade-in">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+            Nossos <span class="text-primary">Produtos</span>
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Oferecemos uma ampla variedade de alimentos frescos e de qualidade
+            premium, selecionados cuidadosamente para atender às necessidades do
+            seu negócio
+          </p>
+        </div>
+
+        <!-- Tabs de Categorias -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12 animate-fade-in">
+          <button
+            class="tab-btn tab-active px-6 py-3 !rounded-button font-semibold transition-all whitespace-nowrap"
+            data-tab="frutas"
+          >
+            <i class="ri-apple-line mr-2"></i>Frutas e Verduras
+          </button>
+          <button
+            class="tab-btn px-6 py-3 !rounded-button font-semibold transition-all whitespace-nowrap bg-gray-100 text-gray-700 hover:bg-primary hover:text-white"
+            data-tab="graos"
+          >
+            <i class="ri-seedling-line mr-2"></i>Grãos e Cereais
+          </button>
+          <button
+            class="tab-btn px-6 py-3 !rounded-button font-semibold transition-all whitespace-nowrap bg-gray-100 text-gray-700 hover:bg-primary hover:text-white"
+            data-tab="frios"
+          >
+            <i class="ri-refrigerator-line mr-2"></i>Frios e Laticínios
+          </button>
+          <button
+            class="tab-btn px-6 py-3 !rounded-button font-semibold transition-all whitespace-nowrap bg-gray-100 text-gray-700 hover:bg-primary hover:text-white"
+            data-tab="bebidas"
+          >
+            <i class="ri-cup-line mr-2"></i>Bebidas
+          </button>
+          <button
+            class="tab-btn px-6 py-3 !rounded-button font-semibold transition-all whitespace-nowrap bg-gray-100 text-gray-700 hover:bg-primary hover:text-white"
+            data-tab="congelados"
+          >
+            <i class="ri-snowflake-line mr-2"></i>Congelados
+          </button>
+        </div>
+
+        <!-- Conteúdo dos Produtos -->
+        <div class="tab-content animate-fade-in" id="frutas">
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20organic%20apples%20red%20green%20varieties%20premium%20quality%20close%20up%20natural%20lighting%20food%20photography%20professional&width=300&height=200&seq=apple1&orientation=landscape"
+                alt="Maçãs Premium"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Maçãs Premium
+                </h3>
+                <p class="text-gray-600">
+                  Variedades Gala, Fuji e Verde, selecionadas pelo frescor e
+                  qualidade
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20organic%20bananas%20yellow%20ripe%20premium%20quality%20bunch%20natural%20lighting%20food%20photography%20professional%20distribution&width=300&height=200&seq=banana1&orientation=landscape"
+                alt="Bananas Orgânicas"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Bananas Orgânicas
+                </h3>
+                <p class="text-gray-600">
+                  Bananas doces e nutritivas, cultivadas sem agrotóxicos
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20organic%20lettuce%20leafy%20greens%20vegetables%20premium%20quality%20close%20up%20natural%20lighting%20food%20photography%20professional&width=300&height=200&seq=lettuce1&orientation=landscape"
+                alt="Folhas Verdes"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Folhas Verdes
+                </h3>
+                <p class="text-gray-600">
+                  Alface, rúcula, espinafre e outras folhas frescas diariamente
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20organic%20tomatoes%20red%20ripe%20premium%20quality%20close%20up%20natural%20lighting%20food%20photography%20professional%20distribution&width=300&height=200&seq=tomato1&orientation=landscape"
+                alt="Tomates Especiais"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Tomates Especiais
+                </h3>
+                <p class="text-gray-600">
+                  Tomates cereja, italiano e salada, colhidos no ponto ideal
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content hidden animate-fade-in" id="graos">
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20rice%20grains%20white%20brown%20varieties%20high%20quality%20food%20photography%20professional%20distribution%20warehouse&width=300&height=200&seq=rice1&orientation=landscape"
+                alt="Arroz Premium"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Arroz Premium
+                </h3>
+                <p class="text-gray-600">
+                  Arroz branco, integral e parboilizado de alta qualidade
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20beans%20varieties%20black%20red%20white%20kidney%20beans%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=beans1&orientation=landscape"
+                alt="Feijões Selecionados"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Feijões Selecionados
+                </h3>
+                <p class="text-gray-600">
+                  Feijão preto, carioca e fradinho, grãos selecionados
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20quinoa%20grains%20superfood%20healthy%20nutrition%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=quinoa1&orientation=landscape"
+                alt="Quinoa Orgânica"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Quinoa Orgânica
+                </h3>
+                <p class="text-gray-600">
+                  Superalimento rico em proteínas e nutrientes essenciais
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20oats%20cereals%20healthy%20breakfast%20nutrition%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=oats1&orientation=landscape"
+                alt="Aveia Premium"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Aveia Premium
+                </h3>
+                <p class="text-gray-600">
+                  Aveia em flocos e farelo, fonte de fibras e energia
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content hidden animate-fade-in" id="frios">
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20cheese%20varieties%20gourmet%20dairy%20products%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=cheese1&orientation=landscape"
+                alt="Queijos Artesanais"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Queijos Artesanais
+                </h3>
+                <p class="text-gray-600">
+                  Mussarela, parmesão, gouda e queijos especiais
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20cold%20cuts%20ham%20salami%20deli%20meats%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=coldcuts1&orientation=landscape"
+                alt="Frios Selecionados"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Frios Selecionados
+                </h3>
+                <p class="text-gray-600">
+                  Presunto, salame, mortadela e outros embutidos premium
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20yogurt%20dairy%20products%20healthy%20nutrition%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=yogurt1&orientation=landscape"
+                alt="Iogurtes Naturais"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Iogurtes Naturais
+                </h3>
+                <p class="text-gray-600">
+                  Iogurtes gregos, naturais e com frutas, ricos em probióticos
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20milk%20dairy%20products%20premium%20quality%20glass%20bottles%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=milk1&orientation=landscape"
+                alt="Leites Especiais"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Leites Especiais
+                </h3>
+                <p class="text-gray-600">
+                  Leite integral, desnatado, sem lactose e vegetais
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content hidden animate-fade-in" id="bebidas">
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Fresh%20natural%20fruit%20juices%20orange%20apple%20grape%20premium%20quality%20bottles%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=juice1&orientation=landscape"
+                alt="Sucos Naturais"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Sucos Naturais
+                </h3>
+                <p class="text-gray-600">
+                  Sucos de laranja, maçã, uva e outras frutas frescas
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20mineral%20water%20bottles%20natural%20spring%20water%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=water1&orientation=landscape"
+                alt="Águas Minerais"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Águas Minerais
+                </h3>
+                <p class="text-gray-600">
+                  Águas minerais naturais e com gás de fontes selecionadas
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20coffee%20beans%20roasted%20arabica%20robusta%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=coffee1&orientation=landscape"
+                alt="Cafés Especiais"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Cafés Especiais
+                </h3>
+                <p class="text-gray-600">
+                  Cafés arábica e robusta, torrados na medida certa
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20tea%20varieties%20green%20black%20herbal%20teas%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=tea1&orientation=landscape"
+                alt="Chás Premium"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Chás Premium
+                </h3>
+                <p class="text-gray-600">
+                  Chás verde, preto, branco e ervas medicinais
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content hidden animate-fade-in" id="congelados">
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20frozen%20vegetables%20broccoli%20peas%20carrots%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=frozenveg1&orientation=landscape"
+                alt="Vegetais Congelados"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Vegetais Congelados
+                </h3>
+                <p class="text-gray-600">
+                  Brócolis, ervilha, cenoura e mix de vegetais
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20frozen%20fruits%20strawberries%20blueberries%20mango%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=frozenfruits1&orientation=landscape"
+                alt="Frutas Congeladas"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Frutas Congeladas
+                </h3>
+                <p class="text-gray-600">
+                  Morango, açaí, manga e frutas vermelhas
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20frozen%20fish%20salmon%20cod%20seafood%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=frozenfish1&orientation=landscape"
+                alt="Peixes e Frutos do Mar"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Peixes e Frutos do Mar
+                </h3>
+                <p class="text-gray-600">
+                  Salmão, bacalhau, camarão e outros frutos do mar
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=Premium%20frozen%20meat%20chicken%20beef%20pork%20high%20quality%20food%20photography%20professional%20distribution&width=300&height=200&seq=frozenmeat1&orientation=landscape"
+                alt="Carnes Congeladas"
+                class="w-full h-48 object-cover object-top"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  Carnes Congeladas
+                </h3>
+                <p class="text-gray-600">
+                  Frango, carne bovina e suína de primeira qualidade
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-20 bg-primary">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16 animate-fade-in">
+          <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
+            Nossos <span class="text-yellow-300">Serviços</span>
+          </h2>
+          <p class="text-xl text-green-100 max-w-3xl mx-auto">
+            Atendemos diversos segmentos do mercado alimentício com soluções
+            personalizadas e entrega garantida
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 animate-fade-in">
+          <div class="bg-white rounded-xl p-8 text-center card-hover">
+            <div
+              class="w-20 h-20 flex items-center justify-center bg-secondary text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-restaurant-line text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Restaurantes</h3>
+            <p class="text-gray-600 leading-relaxed">
+              Fornecimento especializado para restaurantes, com produtos frescos
+              e entrega programada conforme suas necessidades
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl p-8 text-center card-hover">
+            <div
+              class="w-20 h-20 flex items-center justify-center bg-secondary text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-shopping-cart-line text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Supermercados</h3>
+            <p class="text-gray-600 leading-relaxed">
+              Abastecimento completo para supermercados e redes varejistas com
+              logística eficiente e produtos de qualidade
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl p-8 text-center card-hover">
+            <div
+              class="w-20 h-20 flex items-center justify-center bg-secondary text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-store-line text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Mercearias</h3>
+            <p class="text-gray-600 leading-relaxed">
+              Soluções flexíveis para mercearias e pequenos comércios, com
+              pedidos personalizados e entregas pontuais
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl p-8 text-center card-hover">
+            <div
+              class="w-20 h-20 flex items-center justify-center bg-secondary text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-building-line text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">
+              Cozinhas Industriais
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              Fornecimento em grande escala para cozinhas industriais, hospitais
+              e instituições com certificação de qualidade
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16 animate-fade-in">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+            Por que escolher a <span class="text-primary">Connecta</span>?
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 animate-fade-in">
+          <div class="text-center card-hover p-6">
+            <div
+              class="w-24 h-24 flex items-center justify-center bg-gradient-to-br from-primary to-green-600 text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-truck-line text-4xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">
+              Entrega Rápida
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              Entregas em até 24h para região metropolitana com frota própria e
+              rastreamento em tempo real
+            </p>
+          </div>
+
+          <div class="text-center card-hover p-6">
+            <div
+              class="w-24 h-24 flex items-center justify-center bg-gradient-to-br from-secondary to-orange-600 text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-price-tag-line text-4xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">
+              Preços Competitivos
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              Melhores preços do mercado com negociação direta com produtores e
+              condições especiais para grandes volumes
+            </p>
+          </div>
+
+          <div class="text-center card-hover p-6">
+            <div
+              class="w-24 h-24 flex items-center justify-center bg-gradient-to-br from-primary to-green-600 text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-shield-check-line text-4xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">
+              Qualidade Garantida
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              Rigoroso controle de qualidade com certificações HACCP e ISO,
+              garantindo segurança alimentar total
+            </p>
+          </div>
+
+          <div class="text-center card-hover p-6">
+            <div
+              class="w-24 h-24 flex items-center justify-center bg-gradient-to-br from-secondary to-orange-600 text-white rounded-full mx-auto mb-6"
+            >
+              <i class="ri-customer-service-line text-4xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">
+              Atendimento Personalizado
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              Equipe especializada dedicada ao seu negócio com consultoria
+              nutricional e suporte técnico completo
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16 animate-fade-in">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+            O que nossos <span class="text-primary">clientes</span> dizem
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Mais de 500 clientes satisfeitos confiam na Connecta para o
+            fornecimento de alimentos de qualidade
+          </p>
+        </div>
+
+        <div class="relative animate-fade-in">
+          <div class="testimonial-slider overflow-hidden">
+            <div
+              class="flex transition-transform duration-500"
+              id="testimonial-track"
+            >
+              <div class="w-full flex-shrink-0">
+                <div class="grid md:grid-cols-3 gap-8">
+                  <div
+                    class="bg-white rounded-xl p-8 shadow-lg testimonial-card"
+                  >
+                    <div class="flex items-center mb-6">
+                      <img
+                        src="https://readdy.ai/api/search-image?query=Professional%20restaurant%20chef%20smiling%20portrait%20uniform%20kitchen%20background%20confident%20successful%20culinary%20expert&width=80&height=80&seq=chef1&orientation=squarish"
+                        alt="Chef Maria Santos"
+                        class="w-16 h-16 rounded-full object-cover mr-4"
+                      />
+                      <div>
+                        <h4 class="font-bold text-gray-800">Maria Santos</h4>
+                        <p class="text-gray-600">
+                          Chef - Restaurante Sabor & Arte
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex mb-4">
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                      "A Connecta revolucionou nosso fornecimento. Produtos
+                      sempre frescos, entrega pontual e preços justos. Nossos
+                      pratos nunca estiveram tão saborosos!"
+                    </p>
+                  </div>
+
+                  <div
+                    class="bg-white rounded-xl p-8 shadow-lg testimonial-card"
+                  >
+                    <div class="flex items-center mb-6">
+                      <img
+                        src="https://readdy.ai/api/search-image?query=Professional%20supermarket%20manager%20business%20suit%20smiling%20portrait%20confident%20successful%20retail%20executive&width=80&height=80&seq=manager1&orientation=squarish"
+                        alt="João Silva"
+                        class="w-16 h-16 rounded-full object-cover mr-4"
+                      />
+                      <div>
+                        <h4 class="font-bold text-gray-800">João Silva</h4>
+                        <p class="text-gray-600">
+                          Gerente - Supermercado Central
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex mb-4">
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                      "Parceria de 3 anos com a Connecta. Nunca tivemos
+                      problemas de abastecimento. A qualidade dos produtos é
+                      excepcional e o atendimento é nota 10!"
+                    </p>
+                  </div>
+
+                  <div
+                    class="bg-white rounded-xl p-8 shadow-lg testimonial-card"
+                  >
+                    <div class="flex items-center mb-6">
+                      <img
+                        src="https://readdy.ai/api/search-image?query=Professional%20nutritionist%20woman%20white%20coat%20smiling%20portrait%20healthcare%20professional%20confident%20expert&width=80&height=80&seq=nutritionist1&orientation=squarish"
+                        alt="Ana Costa"
+                        class="w-16 h-16 rounded-full object-cover mr-4"
+                      />
+                      <div>
+                        <h4 class="font-bold text-gray-800">Ana Costa</h4>
+                        <p class="text-gray-600">
+                          Nutricionista - Hospital São Lucas
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex mb-4">
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                      "Para nossa cozinha hospitalar, a segurança alimentar é
+                      fundamental. A Connecta atende todos os nossos padrões com
+                      excelência e confiabilidade total."
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="w-full flex-shrink-0">
+                <div class="grid md:grid-cols-3 gap-8">
+                  <div
+                    class="bg-white rounded-xl p-8 shadow-lg testimonial-card"
+                  >
+                    <div class="flex items-center mb-6">
+                      <img
+                        src="https://readdy.ai/api/search-image?query=Professional%20bakery%20owner%20chef%20uniform%20smiling%20portrait%20confident%20successful%20business%20owner&width=80&height=80&seq=baker1&orientation=squarish"
+                        alt="Carlos Mendes"
+                        class="w-16 h-16 rounded-full object-cover mr-4"
+                      />
+                      <div>
+                        <h4 class="font-bold text-gray-800">Carlos Mendes</h4>
+                        <p class="text-gray-600">
+                          Proprietário - Padaria do Bairro
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex mb-4">
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                      "Pequeno negócio, grande parceria! A Connecta entende
+                      nossas necessidades e sempre nos oferece as melhores
+                      condições. Recomendo de olhos fechados!"
+                    </p>
+                  </div>
+
+                  <div
+                    class="bg-white rounded-xl p-8 shadow-lg testimonial-card"
+                  >
+                    <div class="flex items-center mb-6">
+                      <img
+                        src="https://readdy.ai/api/search-image?query=Professional%20food%20service%20manager%20woman%20business%20attire%20smiling%20portrait%20confident%20successful%20executive&width=80&height=80&seq=manager2&orientation=squarish"
+                        alt="Lucia Ferreira"
+                        class="w-16 h-16 rounded-full object-cover mr-4"
+                      />
+                      <div>
+                        <h4 class="font-bold text-gray-800">Lucia Ferreira</h4>
+                        <p class="text-gray-600">
+                          Gerente - Rede de Lanchonetes
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex mb-4">
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                      "Atendemos 15 unidades e a Connecta consegue suprir todas
+                      com a mesma qualidade. Logística impecável e produtos
+                      sempre no padrão que precisamos!"
+                    </p>
+                  </div>
+
+                  <div
+                    class="bg-white rounded-xl p-8 shadow-lg testimonial-card"
+                  >
+                    <div class="flex items-center mb-6">
+                      <img
+                        src="https://readdy.ai/api/search-image?query=Professional%20restaurant%20owner%20businessman%20suit%20smiling%20portrait%20confident%20successful%20entrepreneur&width=80&height=80&seq=owner1&orientation=squarish"
+                        alt="Roberto Lima"
+                        class="w-16 h-16 rounded-full object-cover mr-4"
+                      />
+                      <div>
+                        <h4 class="font-bold text-gray-800">Roberto Lima</h4>
+                        <p class="text-gray-600">
+                          Proprietário - Pizzaria Bella Vista
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex mb-4">
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                      "Desde que começamos a trabalhar com a Connecta, nossa
+                      margem melhorou significativamente. Preços competitivos
+                      sem abrir mão da qualidade!"
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center mt-8 space-x-2">
+            <button
+              class="testimonial-dot w-3 h-3 rounded-full bg-primary"
+              data-slide="0"
+            ></button>
+            <button
+              class="testimonial-dot w-3 h-3 rounded-full bg-gray-300"
+              data-slide="1"
+            ></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16 animate-fade-in">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+            Blog & <span class="text-primary">Notícias</span>
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Fique por dentro das novidades do mercado alimentício, dicas de
+            nutrição e tendências gastronômicas
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 animate-fade-in">
+          <article
+            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+          >
+            <img
+              src="https://readdy.ai/api/search-image?query=Organic%20farming%20sustainable%20agriculture%20fresh%20vegetables%20healthy%20food%20production%20modern%20farming%20techniques%20environmental%20friendly&width=400&height=250&seq=blog1&orientation=landscape"
+              alt="Agricultura Sustentável"
+              class="w-full h-48 object-cover object-top"
+            />
+            <div class="p-6">
+              <div class="flex items-center mb-3">
+                <span
+                  class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium"
+                  >Sustentabilidade</span
+                >
+                <span class="text-gray-500 text-sm ml-3">15 Jan 2025</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-800 mb-3">
+                Agricultura Sustentável: O Futuro dos Alimentos
+              </h3>
+              <p class="text-gray-600 mb-4 leading-relaxed">
+                Descubra como as práticas sustentáveis estão revolucionando a
+                produção de alimentos e beneficiando tanto o meio ambiente
+                quanto a qualidade nutricional...
+              </p>
+              <a
+                href="#"
+                class="text-primary font-semibold hover:text-green-700 transition-colors"
+              >
+                Ler mais <i class="ri-arrow-right-line ml-1"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+          >
+            <img
+              src="https://readdy.ai/api/search-image?query=Healthy%20nutrition%20colorful%20fruits%20vegetables%20balanced%20diet%20wellness%20lifestyle%20nutritious%20food%20arrangement&width=400&height=250&seq=blog2&orientation=landscape"
+              alt="Alimentação Saudável"
+              class="w-full h-48 object-cover object-top"
+            />
+            <div class="p-6">
+              <div class="flex items-center mb-3">
+                <span
+                  class="bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium"
+                  >Nutrição</span
+                >
+                <span class="text-gray-500 text-sm ml-3">12 Jan 2025</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-800 mb-3">
+                5 Tendências em Alimentação Saudável para 2025
+              </h3>
+              <p class="text-gray-600 mb-4 leading-relaxed">
+                Conheça as principais tendências nutricionais que estão moldando
+                os hábitos alimentares e como incorporá-las no seu cardápio...
+              </p>
+              <a
+                href="#"
+                class="text-primary font-semibold hover:text-green-700 transition-colors"
+              >
+                Ler mais <i class="ri-arrow-right-line ml-1"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+          >
+            <img
+              src="https://readdy.ai/api/search-image?query=Food%20safety%20quality%20control%20laboratory%20testing%20professional%20food%20industry%20standards%20certification%20modern%20equipment&width=400&height=250&seq=blog3&orientation=landscape"
+              alt="Segurança Alimentar"
+              class="w-full h-48 object-cover object-top"
+            />
+            <div class="p-6">
+              <div class="flex items-center mb-3">
+                <span
+                  class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium"
+                  >Qualidade</span
+                >
+                <span class="text-gray-500 text-sm ml-3">10 Jan 2025</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-800 mb-3">
+                Certificações de Qualidade: Por que são Importantes?
+              </h3>
+              <p class="text-gray-600 mb-4 leading-relaxed">
+                Entenda a importância das certificações HACCP, ISO e outras
+                normas de qualidade na indústria alimentícia e como elas
+                garantem sua segurança...
+              </p>
+              <a
+                href="#"
+                class="text-primary font-semibold hover:text-green-700 transition-colors"
+              >
+                Ler mais <i class="ri-arrow-right-line ml-1"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+          >
+            <img
+              src=https://readdy.ai/api/search-image?query=Professional%20chef%20in%20white%20uniform%20preparing%20elegant%20gourmet%20dish%20in%20luxury%20restaurant%20kitchen%20high%20end%20culinary%20arts%20fine%20dining%20experience%20professional%20lighting&width=400&height=250&seq=blog4&orientation=landscape"
+              alt="Gastronomia"
+              class="w-full h-48 object-cover object-top"
+            />
+            <div class="p-6">
+              <div class="flex items-center mb-3">
+                <span
+                  class="bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium"
+                  >Gastronomia</span
+                >
+                <span class="text-gray-500 text-sm ml-3">08 Jan 2025</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-800 mb-3">
+                Técnicas Culinárias que Preservam Nutrientes
+              </h3>
+              <p class="text-gray-600 mb-4 leading-relaxed">
+                Aprenda métodos de cocção e preparo que mantêm as propriedades
+                nutricionais dos alimentos, garantindo pratos saudáveis e
+                saborosos...
+              </p>
+              <a
+                href="#"
+                class="text-primary font-semibold hover:text-green-700 transition-colors"
+              >
+                Ler mais <i class="ri-arrow-right-line ml-1"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+          >
+            <img
+              src="https://readdy.ai/api/search-image?query=Food%20market%20trends%20analysis%20business%20growth%20statistics%20charts%20modern%20food%20industry%20economic%20development&width=400&height=250&seq=blog5&orientation=landscape"
+              alt="Mercado Alimentício"
+              class="w-full h-48 object-cover object-top"
+            />
+            <div class="p-6">
+              <div class="flex items-center mb-3">
+                <span
+                  class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium"
+                  >Mercado</span
+                >
+                <span class="text-gray-500 text-sm ml-3">05 Jan 2025</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-800 mb-3">
+                Análise do Mercado Alimentício Brasileiro em 2025
+              </h3>
+              <p class="text-gray-600 mb-4 leading-relaxed">
+                Panorama completo do setor alimentício nacional, principais
+                desafios, oportunidades e projeções para o crescimento do
+                mercado...
+              </p>
+              <a
+                href="#"
+                class="text-primary font-semibold hover:text-green-700 transition-colors"
+              >
+                Ler mais <i class="ri-arrow-right-line ml-1"></i>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+          >
+            <img
+              src="https://readdy.ai/api/search-image?query=Food%20storage%20preservation%20techniques%20modern%20refrigeration%20warehouse%20logistics%20cold%20chain%20management%20professional&width=400&height=250&seq=blog6&orientation=landscape"
+              alt="Armazenamento"
+              class="w-full h-48 object-cover object-top"
+            />
+            <div class="p-6">
+              <div class="flex items-center mb-3">
+                <span
+                  class="bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium"
+                  >Logística</span
+                >
+                <span class="text-gray-500 text-sm ml-3">03 Jan 2025</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-800 mb-3">
+                Melhores Práticas de Armazenamento de Alimentos
+              </h3>
+              <p class="text-gray-600 mb-4 leading-relaxed">
+                Guia completo sobre técnicas de conservação, temperatura ideal e
+                métodos para manter a qualidade dos alimentos por mais tempo...
+              </p>
+              <a
+                href="#"
+                class="text-primary font-semibold hover:text-green-700 transition-colors"
+              >
+                Ler mais <i class="ri-arrow-right-line ml-1"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-12 animate-fade-in">
+          <button
+            class="bg-primary text-white px-8 py-3 !rounded-button font-semibold hover:bg-green-700 transition-colors whitespace-nowrap"
+          >
+            Ver Todos os Artigos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16 animate-fade-in">
+          <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+            Entre em <span class="text-primary">Contato</span>
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Solicite um orçamento personalizado ou tire suas dúvidas. Nossa
+            equipe está pronta para atender você!
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+          <div class="animate-fade-in">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+              <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                Solicitar Orçamento
+              </h3>
+              <form class="space-y-6">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-gray-700 font-medium mb-2"
+                      >Nome Completo</label
+                    >
+                    <input
+                      type="text"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm"
+                      placeholder="Seu nome completo"
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-gray-700 font-medium mb-2"
+                      >E-mail</label
+                    >
+                    <input
+                      type="email"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm"
+                      placeholder="seu@email.com"
+                    />
+                  </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-gray-700 font-medium mb-2"
+                      >Telefone</label
+                    >
+                    <input
+                      type="tel"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm"
+                      placeholder="(11) 99999-9999"
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-gray-700 font-medium mb-2"
+                      >Empresa</label
+                    >
+                    <input
+                      type="text"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm"
+                      placeholder="Nome da sua empresa"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-gray-700 font-medium mb-2"
+                    >Mensagem</label
+                  >
+                  <textarea
+                    rows="4"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm"
+                    placeholder="Descreva suas necessidades, produtos de interesse e volume aproximado..."
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="w-full bg-primary text-white py-4 !rounded-button font-semibold hover:bg-green-700 transition-colors whitespace-nowrap"
+                >
+                  Enviar Solicitação
+                </button>
+              </form>
+            </div>
+
+            <div class="mt-8 grid sm:grid-cols-2 gap-6">
+              <div class="bg-white rounded-xl p-6 shadow-lg">
+                <div
+                  class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg mb-4"
+                >
+                  <i class="ri-phone-line text-xl"></i>
+                </div>
+                <h4 class="font-bold text-gray-800 mb-2">Telefone</h4>
+                <p class="text-gray-600">(11) 3456-7890</p>
+                <p class="text-gray-600">(11) 99876-5432</p>
+              </div>
+              <div class="bg-white rounded-xl p-6 shadow-lg">
+                <div
+                  class="w-12 h-12 flex items-center justify-center bg-secondary text-white rounded-lg mb-4"
+                >
+                  <i class="ri-mail-line text-xl"></i>
+                </div>
+                <h4 class="font-bold text-gray-800 mb-2">E-mail</h4>
+                <p class="text-gray-600">contato@connecta.com.br</p>
+                <p class="text-gray-600">vendas@connecta.com.br</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="animate-fade-in">
+            <div
+              class="bg-white rounded-xl shadow-lg overflow-hidden h-96 mb-6"
+            >
+              <div
+                class="w-full h-full bg-center bg-cover"
+                style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png');"
+              ></div>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <div
+                class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg mb-4"
+              >
+                <i class="ri-map-pin-line text-xl"></i>
+              </div>
+              <h4 class="font-bold text-gray-800 mb-2">Endereço</h4>
+              <p class="text-gray-600 mb-2">
+                Rua das Flores, 1234<br />
+                Distrito Industrial - São Paulo/SP<br />
+                CEP: 01234-567
+              </p>
+              <p class="text-sm text-gray-500">
+                Horário de funcionamento:<br />
+                Segunda a Sexta: 06:00 às 18:00<br />
+                Sábado: 06:00 às 12:00
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <div>
+            <div class="flex items-center mb-6">
+              <img src="assets/Logo Connecta Distribuidora.png" alt="Connecta Distribuidora" class="h-20 w-auto">
+            </div>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+              Distribuidora de alimentos frescos e de qualidade, conectando
+              produtores e consumidores há mais de 15 anos.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-green-600 transition-colors"
+              >
+                <i class="ri-facebook-fill"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-green-600 transition-colors"
+              >
+                <i class="ri-instagram-fill"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-green-600 transition-colors"
+              >
+                <i class="ri-linkedin-fill"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-green-600 transition-colors"
+              >
+                <i class="ri-youtube-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold mb-6">Links Rápidos</h4>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#inicio"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Início</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#sobre"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Sobre Nós</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#produtos"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Produtos</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#servicos"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Serviços</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#blog"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contato"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Contato</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold mb-6">Produtos</h4>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Frutas e Verduras</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Grãos e Cereais</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Frios e Laticínios</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Bebidas</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-primary transition-colors"
+                  >Congelados</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold mb-6">Contato</h4>
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div
+                  class="w-6 h-6 flex items-center justify-center text-primary mr-3 mt-1"
+                >
+                  <i class="ri-map-pin-line"></i>
+                </div>
+                <div>
+                  <p class="text-gray-300">Rua das Flores, 1234</p>
+                  <p class="text-gray-300">São Paulo/SP - CEP: 01234-567</p>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <div
+                  class="w-6 h-6 flex items-center justify-center text-primary mr-3"
+                >
+                  <i class="ri-phone-line"></i>
+                </div>
+                <p class="text-gray-300">(11) 3456-7890</p>
+              </div>
+              <div class="flex items-center">
+                <div
+                  class="w-6 h-6 flex items-center justify-center text-primary mr-3"
+                >
+                  <i class="ri-mail-line"></i>
+                </div>
+                <p class="text-gray-300">contato@connecta.com.br</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-700 pt-8">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-400 text-sm mb-4 md:mb-0">
+              © 2025 Connecta Distribuidora de Alimentos. Todos os direitos
+              reservados.
+            </p>
+            <div class="flex items-center space-x-6">
+              <a
+                href="#"
+                class="text-gray-400 hover:text-primary transition-colors text-sm"
+                >Política de Privacidade</a
+              >
+              <a
+                href="#"
+                class="text-gray-400 hover:text-primary transition-colors text-sm"
+                >Termos de Uso</a
+              >
+              <div class="flex items-center space-x-2">
+                <div
+                  class="w-6 h-6 flex items-center justify-center text-gray-400"
+                >
+                  <i class="ri-visa-fill"></i>
+                </div>
+                <div
+                  class="w-6 h-6 flex items-center justify-center text-gray-400"
+                >
+                  <i class="ri-mastercard-fill"></i>
+                </div>
+                <div
+                  class="w-6 h-6 flex items-center justify-center text-gray-400"
+                >
+                  <i class="ri-paypal-fill"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a
+      href="https://wa.me/5511998765432"
+      target="_blank"
+      class="whatsapp-float"
+    >
+      <div
+        class="w-16 h-16 flex items-center justify-center bg-green-500 text-white rounded-full shadow-lg hover:bg-green-600 transition-colors"
+      >
+        <i class="ri-whatsapp-fill text-2xl"></i>
+      </div>
+    </a>
+
+    <!-- Scripts are now loaded from script.js -->
+  </body>
+</html>
